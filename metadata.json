@@ -1,0 +1,8 @@
+{
+  "name": "MALLVERSE — Virtual Shopping Destination",
+  "description": "Cinematic scroll-driven virtual shopping mall featuring Thread Theory, Sole District, Form & Fable, and Level Up storefronts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
